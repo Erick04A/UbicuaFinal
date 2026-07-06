@@ -1,0 +1,15 @@
+# Ignorar archivos pesados y binarios
+*.mp4
+*.docx
+*.png
+
+# Ignorar caches de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar archivos de configuracion local
+.env
+.idea/
+.vscode/
